@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sorry Website</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            text-align: center;
+            padding: 20px;
+        }
+        .apology {
+            margin: 10px 0;
+        }
+    </style>
+</head>
+<body>
+    <h1>My Apology Website</h1>
+    <div class="apology">I am sorry 😔н!ج𝙰 ͢𝙰ᴮ̟O</div>
+    
+    <div id="repeated-apologies">
+        <!-- JavaScript will insert repeated apologies here -->
+    </div>
+    
+    <div class="apology">sorry from 🅰Џ么𝐀Ɲ</div>
+
+    <script>
+        // Number of repetitions (set to 10 for demo; change to 100000 if you insist, but it will be slow/heavy)
+        const repetitions = 10;  // Change this to 100000 if needed, but beware of performance issues
+        
+        const container = document.getElementById('repeated-apologies');
+        for (let i = 1; i <= repetitions; i++) {
+            const apologyDiv = document.createElement('div');
+            apologyDiv.className = 'apology';
+            apologyDiv.textContent = `I am sorry 100000 times 😔н!ج𝙰 ͢𝙰ᴮ̟O (Apology #${i})`;
+            container.appendChild(apologyDiv);
+        }
+    </script>
+</body>
+</html>
